@@ -1,12 +1,13 @@
 {
   "include": ["src"],
+  "exclude": ["../scratch-vm/dist/**", "../scratch-render/dist/**", "../scratch-svg-renderer/dist/**"],
   "compilerOptions": {
     /* Visit https://aka.ms/tsconfig to read more about this file */
 
     /* Language and Environment */
     "target": "ESNext",
     "jsx": "react",
-    "allowJs": true,
+    "allowJs": false,
 
     /* Modules */
     "module": "commonjs",

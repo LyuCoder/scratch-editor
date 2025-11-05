@@ -47,6 +47,13 @@ const baseConfig = new ScratchWebpackConfigBuilder(
             clean: false
         },
         resolve: {
+            alias: {
+                '@scratch/scratch-vm': path.resolve(__dirname, '../scratch-vm/src/index.js'),
+                '@scratch/scratch-render': path.resolve(__dirname, '../scratch-render/src/index.js'),
+                '@scratch/scratch-svg-renderer': path.resolve(__dirname, '../scratch-svg-renderer/src/index.js')
+            },
+            mainFields: ['webpack', 'browser', 'module', 'main'],
+            conditionNames: ['webpack', 'browser', 'import', 'module', 'default'],
             fallback: {
                 Buffer: require.resolve('buffer/'),
                 stream: require.resolve('stream-browserify')
